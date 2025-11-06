@@ -1,0 +1,19 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`TruncatedTextWithTooltip component renders default options 1`] = `
+<div>
+  A short string
+</div>
+`;
+
+exports[`TruncatedTextWithTooltip component renders default options 2`] = `
+<div>
+  <button
+    class="cursor-help"
+    data-state="closed"
+    type="button"
+  >
+    a string that is more than ...
+  </button>
+</div>
+`;
